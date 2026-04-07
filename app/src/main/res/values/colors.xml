@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_gray">#404040</color>
+
+    <color name="light_text">#A9B4C8</color>
+
+
+
+
+
+        <!-- ── Backgrounds ──────────────────────────────────────── -->
+        <color name="eq_bg_deep_navy">#0A1628</color>   <!-- main background -->
+        <color name="eq_bg_header">#0D1F3C</color>      <!-- header & footer bars -->
+    <!-- band item background -->
+
+    <!-- ── Accent Colors ────────────────────────────────────── -->
+        <color name="eq_accent_cyan">#00B4D8</color>    <!-- primary accent: ON, active SeekBar -->
+    <!-- secondary accent: FETCH buttons -->
+    <!-- mid-fill of SeekBar gradient -->
+
+        <!-- ── Text Colors ──────────────────────────────────────── -->
+        <color name="eq_text_primary">#E8F4FD</color>   <!-- white-ish title text -->
+    <!-- dimmed labels (freq, dB scale) -->
+    <!-- 0 dB label slightly brighter -->
+
+        <!-- ── Zero Line ────────────────────────────────────────── -->
+        <color name="eq_zero_line">#334466</color>      <!-- horizontal 0 dB grid line -->
+    <!-- action bar divider -->
+
+        <!-- ── Buttons ──────────────────────────────────────────── -->
+
+    <!-- ── Switch Track ─────────────────────────────────────── -->
+
+
+</resources>

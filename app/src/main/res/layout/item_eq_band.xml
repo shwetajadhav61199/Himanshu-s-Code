@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="1"
+    android:gravity="center_horizontal"
+    android:paddingStart="2dp"
+    android:paddingEnd="2dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="0dp">
+
+    <!--  dB VALUE LABEL (top)  -->
+    <TextView
+        android:id="@+id/tvDbValue"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight=".05"
+        android:text="@string/value_0"
+        android:textColor="@color/eq_accent_cyan"
+        android:textSize="11sp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"/>
+
+    <!--  VERTICAL SEEKBAR  -->
+
+    <com.pasa.audioeffectstestapp.EqBandView
+        android:id="@+id/eqBandView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

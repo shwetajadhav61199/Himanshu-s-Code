@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed state — click ripple effect -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF48CAE4"/>
+            <corners android:radius="6dp"/>
+            <stroke android:width="1dp" android:color="#FF48CAE4"/>
+        </shape>
+    </item>
+    <!-- Default state -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#1A1A2E"/>
+            <corners android:radius="6dp"/>
+            <stroke android:width="1dp" android:color="#2A2A3E"/>
+        </shape>
+    </item>
+</selector>

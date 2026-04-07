@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="redButton">
+        <item name="android:backgroundTint">#D64545</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+
+</resources>

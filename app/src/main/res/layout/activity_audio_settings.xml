@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:weightSum="1"
+    android:background="@drawable/bg_gradient"
+    android:padding="50dp">
+
+    <!-- TOP BAR -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.15"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/audio_settings"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"/>
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabLayoutZone"
+            android:layout_width="400dp"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            app:tabMode="fixed"
+            app:tabGravity="fill"
+            app:tabIndicatorColor="@color/white"
+            app:tabIndicatorHeight="2dp"
+            app:tabSelectedTextColor="@color/white"
+            app:tabTextColor="@color/light_text"
+            app:tabBackground="@android:color/transparent"
+            app:tabMinWidth="80dp"/>
+
+        <ImageView
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/logo"
+            android:src="@drawable/logo"
+            android:layout_alignParentEnd="true"
+            />
+
+    </RelativeLayout>
+
+    <!-- CONTENT ROW -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight=".75"
+        android:weightSum="1"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <!-- LEFT PANEL -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight=".4"
+            android:orientation="vertical"
+            android:background="@drawable/panel_bg"
+            android:padding="16dp"
+            tools:ignore="NestedWeights">
+
+            <TextView
+                android:id="@+id/tvVolumeZoneLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/driver_volume"
+                android:textColor="@color/light_text"
+                android:textSize="11sp"
+                android:layout_marginBottom="2dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/volume"
+                android:textColor="@color/white"
+                android:textSize="15sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+                <SeekBar
+                    android:id="@+id/seekBarVolume"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="39"
+                    android:progress="20"
+                    android:progressDrawable="@drawable/seekbar_eq_track"
+                    android:thumb="@drawable/seekbar_eq_thumb"
+                    android:thumbOffset="0dp"
+                    android:splitTrack="false"/>
+                <TextView
+                    android:id="@+id/tvVolumeValue"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/volume_txt"
+                    android:textColor="@color/light_text"
+                    android:textSize="12sp"
+                    android:gravity="center"
+                    android:layout_marginStart="6dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/balance"
+                android:textColor="@color/white"
+                android:textSize="15sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+                <SeekBar
+                    android:id="@+id/seekBarBalance"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="39"
+                    android:progress="20"
+                    android:progressDrawable="@drawable/seekbar_eq_track"
+                    android:thumb="@drawable/seekbar_eq_thumb"
+                    android:thumbOffset="0dp"
+                    android:splitTrack="false"/>
+
+                <TextView
+                    android:id="@+id/tvBalanceValue"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/balance_value"
+                    android:textColor="@color/light_text"
+                    android:textSize="12sp"
+                    android:gravity="center"
+                    android:layout_marginStart="6dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fade"
+                android:textColor="@color/white"
+                android:textSize="15sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+                <SeekBar
+                    android:id="@+id/seekBarFade"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="39"
+                    android:progress="20"
+                    android:progressDrawable="@drawable/seekbar_eq_track"
+                    android:thumb="@drawable/seekbar_eq_thumb"
+                    android:thumbOffset="0dp"
+                    android:splitTrack="false"/>
+                <TextView
+                    android:id="@+id/tvFadeValue"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/fade_value"
+                    android:textColor="@color/light_text"
+                    android:textSize="12sp"
+                    android:gravity="center"
+                    android:layout_marginStart="6dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- RIGHT PANEL -->
+
+        <ScrollView
+            android:id="@+id/layoutDriverOnlyFeatures"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight=".6"
+            android:padding="0dp"
+            android:fillViewport="true"
+            android:background="@drawable/panel_bg"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <!--  SVC  -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="9dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:baselineAligned="false"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/svc"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/speed_volume_control"
+                            android:textColor="@color/light_text"
+                            android:textSize="12sp"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="?android:attr/buttonBarStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btnSvcOff"
+                            style="?android:attr/buttonBarButtonStyle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/off"
+                            android:background="@drawable/btn_mode_selector"
+                            android:textColor="@drawable/btn_mode_text_color"
+                            android:paddingHorizontal="16dp"
+                            android:paddingVertical="8dp"
+                            android:layout_marginEnd="6dp" />
+
+                        <Button
+                            android:id="@+id/btnSvcLow"
+                            style="?android:attr/buttonBarButtonStyle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/low"
+                            android:background="@drawable/btn_mode_selector"
+                            android:textColor="@drawable/btn_mode_text_color"
+                            android:paddingHorizontal="16dp"
+                            android:paddingVertical="8dp"
+                            android:layout_marginEnd="6dp" />
+
+                        <Button
+                            android:id="@+id/btnSvcMedium"
+                            style="?android:attr/buttonBarButtonStyle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/medium"
+                            android:background="@drawable/btn_mode_selector"
+                            android:textColor="@drawable/btn_mode_text_color"
+                            android:paddingHorizontal="16dp"
+                            android:paddingVertical="8dp"
+                            android:layout_marginEnd="6dp" />
+
+                        <Button
+                            android:id="@+id/btnSvcHigh"
+                            style="?android:attr/buttonBarButtonStyle" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/high"
+                            android:background="@drawable/btn_mode_selector"
+                            android:textColor="@drawable/btn_mode_text_color"
+                            android:paddingHorizontal="16dp"
+                            android:paddingVertical="8dp"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="9dp"
+                    app:dividerColor="@color/dark_gray"
+                    android:paddingTop="5dp"/>
+
+                <!--  EQ  -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="9dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/band_eq"
+                        android:textColor="@color/white"
+                        android:textSize="15sp"
+                        android:textStyle="bold"/>
+
+                    <Button
+                        android:id="@+id/btnEqualizer"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:padding="10dp"
+                        android:text="@string/configure_eq"
+                        android:textSize="12sp"
+                        android:textColor="@color/light_text"
+                        android:background="@drawable/btn_action_selector"/>
+
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="9dp"
+                    app:dividerColor="@color/dark_gray"
+                    android:paddingTop="5dp"/>
+
+                <!--  OUTPUT MODE  -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center">
+
+                    <Button
+                        android:id="@+id/btnStereo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/stereo"
+                        android:background="@drawable/btn_mode_selector"
+                        android:textColor="@drawable/btn_mode_text_color"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="8dp"
+                        android:layout_marginEnd="6dp"
+                        tools:ignore="ButtonStyle" />
+                    <Button
+                        android:id="@+id/btnDolby"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/dolby_audio"
+                        android:background="@drawable/btn_mode_selector"
+                        android:textColor="@drawable/btn_mode_text_color"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="8dp"
+                        tools:ignore="ButtonStyle" />
+
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="9dp"
+                    app:dividerColor="@color/dark_gray"
+                    android:paddingTop="5dp"/>
+
+                <!--  DJX + ICC  -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="9dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/djx"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/sound_expansion_mode"
+                            android:textColor="@color/light_text"
+                            android:textSize="12sp"/>
+
+                    </LinearLayout>
+
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/switchDjx"
+                        android:layout_width="52dp"
+                        android:layout_height="28dp"
+                        android:checked="false"
+                        android:thumb="@drawable/switch_thumb_selector"
+                        android:track="@drawable/switch_track_dark"/>
+
+                </LinearLayout>
+
+                <com.google.android.material.divider.MaterialDivider
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="9dp"
+                    app:dividerColor="@color/dark_gray"
+                    android:paddingTop="5dp"/>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+</LinearLayout>

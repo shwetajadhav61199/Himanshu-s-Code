@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">AudioUserControlApplication</string>
+    <string name="stereo">Stereo</string>
+    <string name="audio_settings">Audio Settings</string>
+    <string name="driver_volume">DRIVER VOLUME</string>
+    <string name="volume">VOLUME</string>
+    <string name="volume_txt">20</string>
+    <string name="balance">BALANCE</string>
+    <string name="balance_value">5</string>
+    <string name="fade">FADE</string>
+    <string name="fade_value">5</string>
+    <string name="mute">Mute</string>
+    <string name="svc">SVC</string>
+    <string name="speed_volume_control">Speed Volume Control.</string>
+    <string name="off">OFF</string>
+    <string name="low">LOW</string>
+    <string name="medium">MEDIUM</string>
+    <string name="high">HIGH</string>
+    <string name="band_eq">10 / 6 Band EQ</string>
+    <string name="configure_eq"><![CDATA[Configure EQ >]]></string>
+    <string name="dolby_audio">Dolby Audio</string>
+    <string name="sound_expansion_mode">Sound Expansion Mode</string>
+    <string name="djx">DJX</string>
+    <string name="equalizer_settings">Equalizer Settings</string>
+    <string name="value_10">+10</string>
+    <string name="value_5">+5</string>
+    <string name="value_0">0</string>
+    <string name="value_neg_5">-5</string>
+    <string name="value_neg_10">-10</string>
+    <string name="logo">logo</string>
+</resources>
